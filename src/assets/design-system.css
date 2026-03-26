@@ -1,0 +1,84 @@
+:root {
+  --bg: 10, 10, 11;
+  --surface: 17, 17, 20;
+  --surface2: 24, 24, 29;
+  --border: 34, 34, 40;
+  --accent: 246, 166, 35;
+  --accent2: 224, 92, 26;
+  --text: 232, 232, 236;
+  --muted: 102, 102, 112;
+  --live: 255, 68, 85;
+  --win: 61, 220, 132;
+}
+
+body {
+  overflow-x: hidden;
+  background: rgb(var(--bg));
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  color: rgb(var(--text));
+}
+
+.title-text {
+  font-family: 'Bebas Neue';
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: 3px;
+}
+
+.heading-text {
+  font-family: 'Bebas Neue';
+  font-size: 18px;
+  letter-spacing: 2px;
+  font-weight: 400;
+}
+
+.accent-text {
+  font-family: 'Bebas Neue';
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.card-title {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.body-text {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.card-text {
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+.score-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 6px;
+}
+
+.big-score-text {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 100px;
+  letter-spacing: 6px;
+}
+
+.sub-title {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+.logo-text {
+  font-size: 15px;
+  font-family: 'Bebas Neue', sans-serif;
+}
